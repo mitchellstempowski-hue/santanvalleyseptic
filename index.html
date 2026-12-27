@@ -133,6 +133,7 @@
 <h2>Request a septic quote or inspection</h2>
 <p>We coordinate your job with an independent local provider. Your confirmed quote and service agreement come from that provider. Step 1 takes under 30 seconds; Step 2 helps the provider arrive prepared.</p>
 <form class="q" action="https://formspree.io/f/myejlvjw" method="post">
+<input type="hidden" name="_next" value="https://santanvalleyseptic.com/thanks.html">
 <fieldset id="step1"><legend>Step 1 — Service, area and phone</legend>
 <label for="q-service">Service needed<select id="q-service" name="service" required><option value="">Choose a service</option><option>Septic pumping</option><option>Septic installation</option><option>Transfer inspection (property sale)</option><option>Septic inspection</option><option>Maintenance or repair</option><option>Not sure — need advice</option></select></label>
 <label for="q-zip">Property ZIP code<input id="q-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" required></label>
@@ -164,4 +165,28 @@
 <p class="disc">SanTanValleySeptic.com is a septic service coordination service, not a septic pumping or installation company. We do not own pump trucks or excavation equipment. Work is performed by independent local providers in Pinal County, Arizona, and your final quote, service agreement and invoice come from the provider assigned to your job. Prices shown are typical ranges or labeled estimates for guidance only — your confirmed price is the one quoted in writing before work begins. We never publish customer reviews or ratings we cannot verify.</p>
 </div></footer>
 <a class="sticky-call" href="tel:+16233048076">Call (623) 304-8076</a>
+<script>
+(function(){
+var forms=document.querySelectorAll('form[action*="formspree.io"]');
+forms.forEach(function(f){
+ f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var btn=f.querySelector('[type="submit"]');
+  if(btn){btn.disabled=true;btn.textContent='Sending\u2026';}
+  var done=function(){
+    var s=document.createElement('div');
+    s.setAttribute('role','status');
+    s.style.cssText='margin-top:16px;padding:16px 18px;border:2px solid #2e7d32;border-radius:10px;background:#eef7f2;color:#1c2430';
+    s.innerHTML='<strong>Thanks \u2014 your request is in.</strong><br>You\u2019ll hear back <strong>within 24 hours</strong> \u2014 that\u2019s the standard we hold every request to, weekends included.';
+    f.style.display='none';
+    f.parentNode.insertBefore(s,f.nextSibling);
+    s.scrollIntoView({behavior:'smooth',block:'center'});
+  };
+  fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+   .then(function(r){ if(r.ok){done();} else { f.submit(); } })
+   .catch(function(){ f.submit(); });
+ });
+});
+})();
+</script>
 </body></html>
