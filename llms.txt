@@ -27,3 +27,7 @@ San Tan Valley Septic coordinates pumping, inspections, installations, transfer 
 - [Florence, AZ](https://santanvalleyseptic.com/service-areas/florence.html)
 - [Coolidge, AZ](https://santanvalleyseptic.com/service-areas/coolidge.html)
 - [Casa Grande, AZ](https://santanvalleyseptic.com/service-areas/casa-grande.html)
+
+## Full content
+
+- [Full site content (llms-full.txt)](https://santanvalleyseptic.com/llms-full.txt): the complete text of every page on this site, for AI crawlers and search engines.
