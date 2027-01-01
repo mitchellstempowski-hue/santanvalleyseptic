@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://santanvalleyseptic.com/thanks.html">
 <meta property="og:image" content="https://santanvalleyseptic.com/og-cover.svg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='8' y='24' width='48' height='26' rx='6' fill='%230f766e'/%3E%3Crect x='4' y='18' width='56' height='8' rx='3' fill='%238a3b12'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=20261227a">
+<link rel="stylesheet" href="styles.css?v=20270101p2">
 
 <script type="application/ld+json">
 {
@@ -86,13 +86,13 @@
 <a href="faq.html">FAQ</a>
 <a href="contact.html">Contact</a>
 </nav>
-<a class="btn hd-call" href="tel:+19182689648">Call (918) 268-9648</a>
+<a class="hd-call" href="tel:+19182689648">Call or text (918) 268-9648</a>
 </div></header>
 <main class="wrap"><section style="padding:56px 0 64px;max-width:720px">
 <h1>Thanks — your request is in.</h1>
 <p>Your septic quote request is in our queue, and we'll call back with a straight price and a straight answer on timing.</p>
 <p><strong>You'll hear back within 24 hours</strong> — that's the standard we hold every request to, weekends included.</p>
-<p>Need an answer faster? Call <a href="tel:+19182689648"><b>(918) 268-9648</b></a>.</p>
+<p>Need an answer faster? Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648"><b>(918) 268-9648</b></a>.</p>
 <p><a class="btn" href="index.html">Back to the homepage</a></p>
 </section></main>
 <footer class="site"><div class="wrap">
@@ -106,5 +106,8 @@
 <p class="legal"><a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a> · <a href="refunds.html">Refunds &amp; Cancellation</a> · <a href="about.html">About</a> · Operated by MS ECOM LLC, Troy, Michigan.</p>
 <p class="disc">SanTanValleySeptic.com is a septic service coordination service, not a septic pumping or installation company. We do not own pump trucks or excavation equipment. Work is performed by independent local providers in Pinal County, Arizona, and your final quote, service agreement and invoice come from the provider assigned to your job. Prices shown are typical ranges or labeled estimates for guidance only — your confirmed price is the one quoted in writing before work begins. We never publish customer reviews or ratings we cannot verify.</p>
 </div></footer>
-<a class="sticky-call" href="tel:+19182689648">Call (918) 268-9648</a>
+<div class="sticky-quote" role="region" aria-label="Get a quote"><p class="sq-text">Get a free, exact quote — response within 24 hours</p><a class="btn sq-btn" href="contact.html">Get My Free Quote</a><span class="sq-call">Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648">(918) 268-9648</a></span><button type="button" class="sq-x" aria-label="Dismiss">&times;</button></div>
+<script>
+(function(){var b=document.querySelector('.sticky-quote');if(!b)return;var hide=function(){b.style.display='none';document.body.classList.add('sq-off');};try{if(sessionStorage.getItem('sqDismissed')==='1'){hide();}}catch(e){}var x=b.querySelector('.sq-x');if(x){x.addEventListener('click',function(){hide();try{sessionStorage.setItem('sqDismissed','1');}catch(e){}});}})();
+</script>
 </body></html>
